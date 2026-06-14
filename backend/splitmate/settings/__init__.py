@@ -1,0 +1,1 @@
+# SplitMate split configurations package

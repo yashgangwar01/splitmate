@@ -1,0 +1,1 @@
+# SplitMate Django Project Package
